@@ -1,0 +1,13 @@
+{
+  "boatiview.configuration.client": "Boat Item View İstemcisi",
+  "boatiview.configuration.section.boatiview.client.toml": "İstemci ayarları",
+  "boatiview.configuration.section.boatiview.client.toml.title": "İstemci ayarları",
+  "boatiview.configuration.show_hands": "Tekne Hareket Ederken Eşyaları Göster",
+  "boatiview.configuration.show_hands.tooltip": "Tekne hareket ederken eldeki eşyanın görünüp görünmeyeceğini belirler.",
+  "boatiview.configuration.title": "Boat Item View",
+  "boatiview.configuration.whitelisted_items": "Tekne Hareket Ederken Gösterilecek Eşyalar",
+  "boatiview.configuration.whitelisted_items.tooltip": "Elde görünmeye devam edecek eşyalar. Bir mod kimliğinden sonra '*' eklersen o modun tüm eşyaları gösterilir. Örnek: 'modid:*'. '*' işaretinden önce mod kimliği yazmazsan tüm eşyalar gösterilir. Örnek: '*'",
+  "text.autoconfig.boatiview.option.clientConfig.show_hands": "Tekne Hareket Ederken Eşyaları Göster",
+  "text.autoconfig.boatiview.option.clientConfig.whitelisted_items": "Tekne Hareket Ederken Gösterilecek Eşyalar",
+  "text.autoconfig.boatiview.title": "Boat Item View"
+}
