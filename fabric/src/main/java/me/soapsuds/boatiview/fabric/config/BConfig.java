@@ -20,8 +20,12 @@ public class BConfig extends PartitioningSerializer.GlobalData {
 
     @Config(name = BConstants.CONFIG_NAME_CLOTH_CONFIG)
     public static class BClientConfig implements ConfigData {
+
+        @ConfigEntry.Gui.Tooltip
         @Comment("Toggle whether the item held in hand should be rendered whilst the boat is moving")
         public boolean show_hands = true;
+
+        @ConfigEntry.Gui.Tooltip
         @Comment("List of items that will make the hand display when a boat is moving. Seperate every entry except the last one with commas\nTo include all items for a particular modid use the wildcard character '*'. E.g. modid:*.\nIf no Mod ID is specified before the '*' character, all items will be included. E.g. '*'. Item Tags using a '#' character are also supported. E.g. #minecraft:clonable_maps")
         public List<String> whitelisted_items = BConstants.DEFAULT_CONFIG_OPTIONS;
 

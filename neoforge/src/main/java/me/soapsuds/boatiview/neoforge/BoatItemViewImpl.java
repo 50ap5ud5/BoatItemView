@@ -29,14 +29,14 @@ public class BoatItemViewImpl {
 	}
 
 	public void onGatherData(GatherDataEvent.Client e) {
-		DataGenerator generator = e.getGenerator();
-		generator.addProvider(true, new BEnglishLangGen(generator.getPackOutput()));
-		generator.addProvider(true, new BChineseChinaLangGen(generator.getPackOutput()));
-		generator.addProvider(true, new BFrenchFranceLangGen(generator.getPackOutput()));
-		generator.addProvider(true, new BPortugueseBrazilLangGen(generator.getPackOutput()));
-		generator.addProvider(true, new BSpanishLangGen(generator.getPackOutput()));
-		generator.addProvider(true, new BSpanishMexicanLangGen(generator.getPackOutput()));
-		generator.addProvider(true, new BItalianLangGen(generator.getPackOutput()));
-		generator.addProvider(true, new BUkranianLangGen(generator.getPackOutput()));
+		e.addProvider(output -> new BEnglishLangGen(output));
+		e.addProvider(BChineseChinaLangGen::new);
+		e.addProvider(BFrenchFranceLangGen::new);
+		e.addProvider(BPortugueseBrazilLangGen::new);
+		e.addProvider(BSpanishLangGen::new);
+		e.addProvider(BSpanishMexicanLangGen::new);
+		e.addProvider(BItalianLangGen::new);
+		e.addProvider(BUkranianLangGen::new);
+		e.addProvider(BTurkishLangGen::new);
 	}
 }

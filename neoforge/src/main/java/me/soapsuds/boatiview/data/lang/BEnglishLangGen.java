@@ -16,7 +16,7 @@ public class BEnglishLangGen extends LanguageProvider {
     }
 
     public BEnglishLangGen(PackOutput out, String locale) {
-        super(out, BoatItemView.MODID, locale);
+        super(out, locale);
     }
 
 	@Override
@@ -30,8 +30,8 @@ public class BEnglishLangGen extends LanguageProvider {
         this.add(BTranslationKeys.CLIENT_CONFIG_TITLE, "Boat Item View Client");
         this.add(BTranslationKeys.CLIENT_CONFIG_SECTION, "Client settings");
         this.add(BTranslationKeys.CLIENT_CONFIG_SECTION_TITLE, "Client settings");
-        this.add(BTranslationKeys.configComment(BTranslationKeys.CONFIG_SHOW_HANDS), "Toggle whether the item in hand should be rendered whilst the boat is moving");
-        this.add(BTranslationKeys.configComment(BTranslationKeys.CONFIG_WHITELIST_ITEMS), "Items that will remain displayed in hand. Adding the character '*' after a Mod ID will include all items from the mod. E.g. 'modid:*'. If no Mod ID is specified before the '*' character, all items will be included. E.g. '*'");
+        this.addConfigComment(BTranslationKeys.CONFIG_SHOW_HANDS, "Toggle whether the item in hand should be rendered whilst the boat is moving");
+        this.addConfigComment(BTranslationKeys.CONFIG_WHITELIST_ITEMS, "Items that will remain displayed in hand. Adding the character '*' after a Mod ID will include all items from the mod. E.g. 'modid:*'. If no Mod ID is specified before the '*' character, all items will be included. E.g. '*'. Item Tags using a '#' character are also supported. E.g. #minecraft:clonable_maps");
 	}
 
     protected void addConfigTranslations(String key, String translation){
@@ -42,6 +42,11 @@ public class BEnglishLangGen extends LanguageProvider {
     protected void addConfigTitleTranslation(String translation){
         this.add(BTranslationKeys.configTitle(BConstants.ConfigType.CLOTH), translation);
         this.add(BTranslationKeys.configTitle(BConstants.ConfigType.NEOFORGE), translation);
+    }
+
+    protected void addConfigComment(String key, String translation){
+        this.add(BTranslationKeys.configComment(key, BConstants.ConfigType.CLOTH), translation);
+        this.add(BTranslationKeys.configComment(key, BConstants.ConfigType.NEOFORGE), translation);
     }
 
 

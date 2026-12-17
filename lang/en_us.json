@@ -6,8 +6,10 @@
   "boatiview.configuration.show_hands.tooltip": "Toggle whether the item in hand should be rendered whilst the boat is moving",
   "boatiview.configuration.title": "Boat Item View",
   "boatiview.configuration.whitelisted_items": "Items to display in Moving Boat",
-  "boatiview.configuration.whitelisted_items.tooltip": "Items that will remain displayed in hand. Adding the character '*' after a Mod ID will include all items from the mod. E.g. 'modid:*'. If no Mod ID is specified before the '*' character, all items will be included. E.g. '*'",
+  "boatiview.configuration.whitelisted_items.tooltip": "Items that will remain displayed in hand. Adding the character '*' after a Mod ID will include all items from the mod. E.g. 'modid:*'. If no Mod ID is specified before the '*' character, all items will be included. E.g. '*'. Item Tags using a '#' character are also supported. E.g. #minecraft:clonable_maps",
   "text.autoconfig.boatiview.option.clientConfig.show_hands": "Show Items in Moving Boat",
+  "text.autoconfig.boatiview.option.clientConfig.show_hands.@Tooltip": "Toggle whether the item in hand should be rendered whilst the boat is moving",
   "text.autoconfig.boatiview.option.clientConfig.whitelisted_items": "Items to display in Moving Boat",
+  "text.autoconfig.boatiview.option.clientConfig.whitelisted_items.@Tooltip": "Items that will remain displayed in hand. Adding the character '*' after a Mod ID will include all items from the mod. E.g. 'modid:*'. If no Mod ID is specified before the '*' character, all items will be included. E.g. '*'. Item Tags using a '#' character are also supported. E.g. #minecraft:clonable_maps",
   "text.autoconfig.boatiview.title": "Boat Item View"
 }
